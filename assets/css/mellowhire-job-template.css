@@ -1,0 +1,119 @@
+.creativehire-single {
+    --mh-template-text: #29231f;
+    --mh-template-border: #ded6ce;
+    --mh-template-surface: #fbf8f4;
+    --mh-template-accent: #9e402c;
+
+    box-sizing: border-box;
+    width: min(100%, 54rem);
+    margin: 0 auto;
+    padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 4vw, 2rem);
+    color: var(--mh-template-text);
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+.creativehire-single .creativehire-article__header {
+    margin-bottom: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.creativehire-single .creativehire-article__title {
+    margin: 0;
+    font: inherit;
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+}
+
+.creativehire-single .creativehire-article__content {
+    overflow-wrap: anywhere;
+}
+
+.creativehire-single .creativehire-article__content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.creativehire-single .creativehire-meta__item {
+    border-color: var(--mh-brand-border, var(--mh-template-border));
+    border-radius: 999px;
+    opacity: 1;
+}
+
+.creativehire-single .creativehire-form-wrapper {
+    margin-top: 2.25rem;
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 1px solid var(--mh-brand-border, var(--mh-template-border));
+    border-radius: 1rem;
+    background: var(--mh-brand-background, var(--mh-template-surface));
+}
+
+.creativehire-single .creativehire-form__title {
+    margin-top: 0;
+    font: inherit;
+    font-size: clamp(1.35rem, 4vw, 1.85rem);
+    font-weight: 650;
+    line-height: 1.2;
+}
+
+.creativehire-single .creativehire-form__grid {
+    gap: 1.25rem;
+}
+
+.creativehire-single .creativehire-field__input {
+    min-width: 0;
+    min-height: 2.75rem;
+    border: 1px solid var(--mh-brand-border, var(--mh-template-border));
+    border-radius: 0.5rem;
+    background: var(--mh-brand-background, #fff);
+    color: var(--mh-brand-text, var(--mh-template-text));
+}
+
+.creativehire-single .creativehire-field__input--file {
+    border-style: dashed;
+}
+
+.creativehire-single .creativehire-field__input--file::file-selector-button {
+    margin-inline-end: 0.5rem;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid var(--mh-brand-border, var(--mh-template-border));
+    border-radius: 0.3rem;
+    background: var(--mh-brand-background, var(--mh-template-surface));
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.creativehire-single .creativehire-video-interview {
+    margin: 0;
+    border-color: var(--mh-brand-border, var(--mh-template-border));
+}
+
+.creativehire-single .creativehire-video-interview legend {
+    padding-inline: 0.35rem;
+    font-weight: 600;
+}
+
+.creativehire-single .creativehire-form__submit {
+    min-height: 2.75rem;
+    padding: 0.65rem 1.25rem;
+    border: 1px solid var(--mh-brand-accent, var(--mh-template-accent));
+    border-radius: 0.5rem;
+    background: var(--mh-brand-accent, var(--mh-template-accent));
+    color: var(--mh-brand-foreground, #fff);
+    line-height: 1.25;
+}
+
+.creativehire-single :is(.creativehire-field__input, .creativehire-form__submit, .creativehire-video-interview button):focus-visible {
+    outline: 2px solid var(--mh-brand-accent, var(--mh-template-accent));
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .creativehire-single .creativehire-form__submit {
+        width: 100%;
+    }
+}
